@@ -21,3 +21,4 @@ body { background: var(--color-bg); color: var(--color-text); font-family: var(-
 .card__note { color: var(--color-muted); font-size: 14px; line-height: 17px; }
 .info { margin-top: var(--gap-list); }
 .info__list { list-style: none; color: var(--color-muted); font-size: 14px; line-height: 17px; }
+.info__list li + li { margin-top: var(--gap-card); }
