@@ -19,3 +19,6 @@ body { background: var(--color-bg); color: var(--color-text); font-family: var(-
 .card { display: flex; flex-direction: column; gap: var(--gap-card); padding: var(--space-card); background: var(--color-surface); border-radius: var(--radius-card); }
 .card__name { font-size: 16px; font-weight: 600; line-height: 19px; }
 .card__note { color: var(--color-muted); font-size: 14px; line-height: 17px; }
+.info { margin-top: var(--gap-list); }
+.info__list { list-style: none; color: var(--color-muted); font-size: 14px; line-height: 17px; }
+.info__list li + li { margin-top: var(--gap-card); }
